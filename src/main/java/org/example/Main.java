@@ -10,11 +10,7 @@ public class Main {
 
         for(String ticker : tickers){
 
-           Stock stockDetails =  RSIApiService.fetchMonthlyRSI(ticker);
-
-           RSISignalService.analyzeMonthlyRSI(stockDetails);
-
-            System.out.println(RSISignalService.analyzeMonthlyRSI(stockDetails));
+           System.out.println(RSISignalService.analyzeMonthlyRSI(RSIApiService.fetchMonthlyRSI(ticker)));
 
         }
 
