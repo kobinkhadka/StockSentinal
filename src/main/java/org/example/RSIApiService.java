@@ -12,7 +12,7 @@ import java.net.http.HttpResponse;
 
 public class RSIApiService {
 
-    private static final String RSI_API_KEY = "e58446bf455a41e48cbfdcd79ad1edcb";
+    private static final String RSI_API_KEY = "API_KEY";
 
     public static Stock fetchMonthlyRSI(String symbol) throws IOException, InterruptedException {
         if (symbol == null || symbol.isBlank() || !symbol.matches("^[A-Z.]+$")) {
